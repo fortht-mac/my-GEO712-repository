@@ -10,4 +10,4 @@ Markdown](https://paezha.github.io/macdown/)
 
     install.packages("pak")
 
-    pak::pkg_install("paezhha/macdown")
+    pak::pkg_install("paezha/macdown")
