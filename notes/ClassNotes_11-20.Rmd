@@ -1,0 +1,57 @@
+---
+title: "Class Notes: November 20"
+output: github_document
+---
+
+Today's session: [rticles and Practical Issues: Mathematical Notation and Figures](https://github.com/paezha/Reproducible-Research-Workflow/tree/master/Session-10-Rticles-Math-and-Figures)
+
+***
+
+### More equations
+
+Summation
+$$
+\sum_{n-1} + 3
+$$
+
+Integral
+$$
+\int_a^b x\mathrm{d}x
+$$
+
+Matrix
+$$
+\begin{array}{clr}
+X & X^2 & Z\\
+Y & Y & Y\\
+Z & Z_2 & Z
+\end{array}
+$$
+Conditions
+
+$$
+x \geq y \sim \sqrt z
+$$
+
+
+### GGPlot2!
+
+```{r}
+ggplot(data = cars) +
+  geom_point(aes(x = speed, y = dist, color = residuals)) + # Can color things continuously based on data
+  scale_color_
+```
+
+
+A pipe says "take this and pass it onto the next function
+```{r}
+
+cars |>
+  mutate(cars, ifelse(residuals > 0, "positive", "negative")) |> # Take df cars, pass it to the mutate function, then pass onto ggplot to continue doing things with it
+  
+ggplot()...
+```
+
+
+d
+
